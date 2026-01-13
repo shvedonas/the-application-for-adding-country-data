@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Shvedova_A_A</string>
+    <string-array name="cities">
+        <item>Москва</item>
+        <item>Берлин</item>
+        <item>Париж</item>
+        <item>Лондон</item>
+        <item>Мадрид</item>
+        <item>Рим</item>
+        <item>Варшава</item>
+        <item>Минск</item>
+        <item>Прага</item>
+        <item>Киев</item>
+        <item>Токио</item>
+        <item>Сеул</item>
+        <item>Пекин</item>
+        <item>Вашингтон</item>
+        <item>Нью-Йорк</item>
+        <item>Оттава</item>
+        <item>Сидней</item>
+        <item>Мельбурн</item>
+        <item>Дели</item>
+        <item>Бангкок</item>
+    </string-array>
+
+    <string-array name="countries">
+        <item>Россия</item>
+        <item>Германия</item>
+        <item>Франция</item>
+        <item>Великобритания</item>
+        <item>Испания</item>
+        <item>Италия</item>
+        <item>Польша</item>
+        <item>Беларусь</item>
+        <item>Чехия</item>
+        <item>Украина</item>
+        <item>Япония</item>
+        <item>Южная Корея</item>
+        <item>Китай</item>
+        <item>США</item>
+        <item>США</item>
+        <item>Канада</item>
+        <item>Австралия</item>
+        <item>Австралия</item>
+        <item>Индия</item>
+        <item>Таиланд</item>
+    </string-array>
+
+    <string-array name="languages">
+        <item>Русский</item>
+        <item>Немецкий</item>
+        <item>Французский</item>
+        <item>Английский</item>
+        <item>Испанский</item>
+        <item>Итальянский</item>
+        <item>Польский</item>
+        <item>Белорусский</item>
+        <item>Чешский</item>
+        <item>Украинский</item>
+        <item>Японский</item>
+        <item>Корейский</item>
+        <item>Китайский</item>
+        <item>Английский</item>
+        <item>Английский</item>
+        <item>Английский</item>
+        <item>Английский</item>
+        <item>Английский</item>
+        <item>Хинди</item>
+        <item>Тайский</item>
+    </string-array>
+</resources>
